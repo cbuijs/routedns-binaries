@@ -1,8 +1,8 @@
-go version go1.27.4
+go version go1.27.5
 
 Modifications:
 
-RouteDNS version/tag: v0.1.250
+RouteDNS version/tag: v1.1.2
 
 - Use "ReusePort: true" on dns-listener
 
